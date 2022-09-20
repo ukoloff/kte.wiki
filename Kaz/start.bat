@@ -1,0 +1,1 @@
+NPRecognition.exe InputTest_1.txt Test_1.xml
