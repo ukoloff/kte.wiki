@@ -1,0 +1,6 @@
+
+
+Fatal error: Exception code=C0000005 @ 04/04/2011 02:56:32 PM. Error log file: C:\SUMZ_mater_SQL\VFP7Rerr.log
+	Called from -  frm_mater.load line 0  { }
+	Called from -  fm_det_ot1.command7.click line 0  { }
+	Called from -  mainprog_new line 0  { c:\sumz_mater_sql\materials_sql_040411.exe}
